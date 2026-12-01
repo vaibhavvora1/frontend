@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://matchwise-ai-latest.onrender.com/sitemap.xml
